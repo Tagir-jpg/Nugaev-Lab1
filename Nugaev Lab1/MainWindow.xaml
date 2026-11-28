@@ -1,0 +1,38 @@
+﻿<Window x:Class="LabRab1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вариант 6. Дата" Height="280" Width="420"
+        WindowStartupLocation="CenterScreen">
+    <Grid ShowGridLines="True" DataContext="AssemblyInfo">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Поля ввода: день, месяц, год -->
+        <Label Grid.Row="0" Grid.Column="0" Content="День:" Margin="5"/>
+        <TextBox x:Name="DayBox" Grid.Row="0" Grid.Column="1"
+                 PreviewTextInput="DateBox_PreviewTextInput" Margin="5" Padding="2"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Месяц:" Margin="5"/>
+        <TextBox x:Name="MonthBox" Grid.Row="1" Grid.Column="1"
+                 PreviewTextInput="DateBox_PreviewTextInput" Margin="5" Padding="2"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="Год:" Margin="5"/>
+        <TextBox x:Name="YearBox" Grid.Row="2" Grid.Column="1"
+                 PreviewTextInput="DateBox_PreviewTextInput" Margin="5" Padding="2"/>
+
+        <!-- Кнопки: метод 1 и метод 2 -->
+        <Button x:Name="BtnIncYear" Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                Content="Увеличить год на 1" Click="BtnIncYear_Click" Margin="5" Padding="5"/>
+        <Button x:Name="BtnDecTwoDays" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2"
+                Content="Уменьшить дату на 2 дня" Click="BtnDecTwoDays_Click" Margin="5" Padding="5"/>
+    </Grid>
+</Window>
